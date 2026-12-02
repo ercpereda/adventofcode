@@ -35,7 +35,7 @@ def main():
 
     print(f"{normal_distance=}")
 
-    rearrenged_program = sorted(program, key=lambda i: waypoints[i], reverse=True)
+    rearrenged_program = sorted(program, key=waypoints.__getitem__, reverse=True)
  
     rearrenged_distance = calculate_distance(rearrenged_program)
     print(f"{rearrenged_distance=}")
