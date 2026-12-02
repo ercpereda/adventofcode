@@ -4,10 +4,14 @@ open Base;;
 (* let input = Advent.read_lines "../data/day11-example-input.txt" ;; *)
 (* let sm = SkyMap.of_string_list input;; *)
 
-open Advent__Day12;;
-let input = Advent.read_lines "../data/day12-example-input.txt";;
-let line = input |> List.hd_exn;;
-let springs, damage_groups = parse_line line;;
-let results = List.map input ~f:(fun l -> let s, dg = parse_line l in arrangements s dg);;
-let usprings, udamage_groups = parse_line_with_unfold line;;
-let uresults = List.map input ~f:(fun l -> let s, dg = parse_line_with_unfold l in arrangements s dg);;
+(* open Advent__Day12;; *)
+(* let input = Advent.read_lines "../data/day12-example-input.txt";; *)
+(* let line = input |> List.hd_exn;; *)
+(* let springs, damage_groups = parse_line line;; *)
+(* let results = List.map input ~f:(fun l -> let s, dg = parse_line l in arrangements s dg);; *)
+(* let usprings, udamage_groups = parse_line_with_unfold line;; *)
+(* let uresults = List.map input ~f:(fun l -> let s, dg = parse_line_with_unfold l in arrangements s dg);; *)
+
+open Advent__Day13;;
+let input = Advent.read_lines "../data/day13-example-input.txt";;
+(* let mirrors = Mirrors.of_string_list input;; *)
